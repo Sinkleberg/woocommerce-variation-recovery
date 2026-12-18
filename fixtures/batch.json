@@ -1,0 +1,43 @@
+{
+  "batch_id": "LAMPS-DEC18-01",
+  "from_tax_bp": 500,
+  "to_tax_bp": 825,
+  "rows": [
+    {
+      "sku": "LMP-SL-D",
+      "finish": "Slate",
+      "height": "Desk",
+      "from_cents": 4000,
+      "from_stock": 7,
+      "to_cents": 4400,
+      "to_stock": 4
+    },
+    {
+      "sku": "LMP-SL-T",
+      "finish": "Slate",
+      "height": "Tall",
+      "from_cents": 5200,
+      "from_stock": 6,
+      "to_cents": 5300,
+      "to_stock": 5
+    },
+    {
+      "sku": "LMP-MS-D",
+      "finish": "Moss",
+      "height": "Desk",
+      "from_cents": 4200,
+      "from_stock": 5,
+      "to_cents": 4200,
+      "to_stock": 2
+    },
+    {
+      "sku": "LMP-MS-T",
+      "finish": "Moss",
+      "height": "Tall",
+      "from_cents": 5400,
+      "from_stock": 3,
+      "to_cents": 5600,
+      "to_stock": 0
+    }
+  ]
+}

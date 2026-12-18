@@ -1,0 +1,53 @@
+{
+  "product": {
+    "sku": "ARC-LAMP",
+    "name": "Arc Desk Lamp",
+    "description": "A compact, adjustable lamp for reading and close work. Pick a finish and height.",
+    "finishes": [
+      "Slate",
+      "Moss"
+    ],
+    "heights": [
+      "Desk",
+      "Tall"
+    ],
+    "variations": [
+      {
+        "sku": "LMP-SL-D",
+        "finish": "Slate",
+        "height": "Desk",
+        "price_cents": 4000,
+        "stock": 7
+      },
+      {
+        "sku": "LMP-SL-T",
+        "finish": "Slate",
+        "height": "Tall",
+        "price_cents": 5200,
+        "stock": 6
+      },
+      {
+        "sku": "LMP-MS-D",
+        "finish": "Moss",
+        "height": "Desk",
+        "price_cents": 4200,
+        "stock": 5
+      },
+      {
+        "sku": "LMP-MS-T",
+        "finish": "Moss",
+        "height": "Tall",
+        "price_cents": 5400,
+        "stock": 3
+      }
+    ]
+  },
+  "control": {
+    "sku": "COVE-TRAY",
+    "name": "Cove Cable Tray",
+    "description": "A low tray for keeping spare cables off the desk.",
+    "price_cents": 1990,
+    "stock": 9
+  },
+  "tax_rate_bp": 500
+}

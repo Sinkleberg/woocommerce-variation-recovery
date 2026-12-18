@@ -1,0 +1,4 @@
+__pycache__/
+*.sql
+*.zip
+node_modules/

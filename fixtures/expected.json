@@ -1,0 +1,117 @@
+{
+  "variation_fields": [
+    "sku",
+    "finish",
+    "height",
+    "regular_cents",
+    "display_cents",
+    "stock",
+    "stock_status"
+  ],
+  "before": [
+    [
+      "LMP-MS-D",
+      "Moss",
+      "Desk",
+      4200,
+      4410,
+      5,
+      "instock"
+    ],
+    [
+      "LMP-MS-T",
+      "Moss",
+      "Tall",
+      5400,
+      5670,
+      3,
+      "instock"
+    ],
+    [
+      "LMP-SL-D",
+      "Slate",
+      "Desk",
+      4000,
+      4200,
+      7,
+      "instock"
+    ],
+    [
+      "LMP-SL-T",
+      "Slate",
+      "Tall",
+      5200,
+      5460,
+      6,
+      "instock"
+    ]
+  ],
+  "after": [
+    [
+      "LMP-MS-D",
+      "Moss",
+      "Desk",
+      4200,
+      4547,
+      2,
+      "instock"
+    ],
+    [
+      "LMP-MS-T",
+      "Moss",
+      "Tall",
+      5600,
+      6062,
+      0,
+      "outofstock"
+    ],
+    [
+      "LMP-SL-D",
+      "Slate",
+      "Desk",
+      4400,
+      4763,
+      4,
+      "instock"
+    ],
+    [
+      "LMP-SL-T",
+      "Slate",
+      "Tall",
+      5300,
+      5737,
+      5,
+      "instock"
+    ]
+  ],
+  "tax_bp": [
+    500,
+    825
+  ],
+  "stock_totals": [
+    21,
+    11
+  ],
+  "control": {
+    "sku": "COVE-TRAY",
+    "regular_cents": 1990,
+    "display_cents": 1990,
+    "stock": 9,
+    "stock_status": "instock",
+    "tax_status": "none"
+  },
+  "storefront": {
+    "before": {
+      "price": "$42.00",
+      "stock": "7 in stock"
+    },
+    "after": {
+      "price": "$47.63",
+      "stock": "4 in stock"
+    },
+    "restored": {
+      "price": "$42.00",
+      "stock": "7 in stock"
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "versions": {
+    "wordpress": "6.9.4",
+    "woocommerce": "10.4.3"
+  },
+  "before": {
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3"
+    },
+    "product_id": 10,
+    "variation_rows": [
+      {
+        "id": 14,
+        "parent_id": 10,
+        "sku": "LMP-MS-D",
+        "finish": "Moss",
+        "height": "Desk",
+        "regular_cents": 4200,
+        "display_cents": 4410,
+        "stock": 5,
+        "stock_status": "instock"
+      },
+      {
+        "id": 15,
+        "parent_id": 10,
+        "sku": "LMP-MS-T",
+        "finish": "Moss",
+        "height": "Tall",
+        "regular_cents": 5400,
+        "display_cents": 5670,
+        "stock": 3,
+        "stock_status": "instock"
+      },
+      {
+        "id": 12,
+        "parent_id": 10,
+        "sku": "LMP-SL-D",
+        "finish": "Slate",
+        "height": "Desk",
+        "regular_cents": 4000,
+        "display_cents": 4200,
+        "stock": 7,
+        "stock_status": "instock"
+      },
+      {
+        "id": 13,
+        "parent_id": 10,
+        "sku": "LMP-SL-T",
+        "finish": "Slate",
+        "height": "Tall",
+        "regular_cents": 5200,
+        "display_cents": 5460,
+        "stock": 6,
+        "stock_status": "instock"
+      }
+    ],
+    "tax_bp": 500,
+    "tax_region": "US:OR",
+    "control": {
+      "id": 16,
+      "sku": "COVE-TRAY",
+      "regular_cents": 1990,
+      "display_cents": 1990,
+      "stock": 9,
+      "stock_status": "instock",
+      "tax_status": "none"
+    },
+    "receipt_count": 0,
+    "canary_option": "baseline",
+    "canary_row": "baseline"
+  },
+  "after": {
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3"
+    },
+    "product_id": 10,
+    "variation_rows": [
+      {
+        "id": 14,
+        "parent_id": 10,
+        "sku": "LMP-MS-D",
+        "finish": "Moss",
+        "height": "Desk",
+        "regular_cents": 4200,
+        "display_cents": 4547,
+        "stock": 2,
+        "stock_status": "instock"
+      },
+      {
+        "id": 15,
+        "parent_id": 10,
+        "sku": "LMP-MS-T",
+        "finish": "Moss",
+        "height": "Tall",
+        "regular_cents": 5600,
+        "display_cents": 6062,
+        "stock": 0,
+        "stock_status": "outofstock"
+      },
+      {
+        "id": 12,
+        "parent_id": 10,
+        "sku": "LMP-SL-D",
+        "finish": "Slate",
+        "height": "Desk",
+        "regular_cents": 4400,
+        "display_cents": 4763,
+        "stock": 4,
+        "stock_status": "instock"
+      },
+      {
+        "id": 13,
+        "parent_id": 10,
+        "sku": "LMP-SL-T",
+        "finish": "Slate",
+        "height": "Tall",
+        "regular_cents": 5300,
+        "display_cents": 5737,
+        "stock": 5,
+        "stock_status": "instock"
+      }
+    ],
+    "tax_bp": 825,
+    "tax_region": "US:OR",
+    "control": {
+      "id": 16,
+      "sku": "COVE-TRAY",
+      "regular_cents": 1990,
+      "display_cents": 1990,
+      "stock": 9,
+      "stock_status": "instock",
+      "tax_status": "none"
+    },
+    "receipt_count": 1,
+    "canary_option": "baseline",
+    "canary_row": "baseline"
+  },
+  "restored": {
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3"
+    },
+    "product_id": 10,
+    "variation_rows": [
+      {
+        "id": 14,
+        "parent_id": 10,
+        "sku": "LMP-MS-D",
+        "finish": "Moss",
+        "height": "Desk",
+        "regular_cents": 4200,
+        "display_cents": 4410,
+        "stock": 5,
+        "stock_status": "instock"
+      },
+      {
+        "id": 15,
+        "parent_id": 10,
+        "sku": "LMP-MS-T",
+        "finish": "Moss",
+        "height": "Tall",
+        "regular_cents": 5400,
+        "display_cents": 5670,
+        "stock": 3,
+        "stock_status": "instock"
+      },
+      {
+        "id": 12,
+        "parent_id": 10,
+        "sku": "LMP-SL-D",
+        "finish": "Slate",
+        "height": "Desk",
+        "regular_cents": 4000,
+        "display_cents": 4200,
+        "stock": 7,
+        "stock_status": "instock"
+      },
+      {
+        "id": 13,
+        "parent_id": 10,
+        "sku": "LMP-SL-T",
+        "finish": "Slate",
+        "height": "Tall",
+        "regular_cents": 5200,
+        "display_cents": 5460,
+        "stock": 6,
+        "stock_status": "instock"
+      }
+    ],
+    "tax_bp": 500,
+    "tax_region": "US:OR",
+    "control": {
+      "id": 16,
+      "sku": "COVE-TRAY",
+      "regular_cents": 1990,
+      "display_cents": 1990,
+      "stock": 9,
+      "stock_status": "instock",
+      "tax_status": "none"
+    },
+    "receipt_count": 0,
+    "canary_option": "baseline",
+    "canary_row": "baseline"
+  },
+  "screens": {
+    "before": {
+      "stage": "before",
+      "price": "$42.00",
+      "stock": "7 in stock",
+      "selectedId": 12,
+      "outboundRequests": 0,
+      "browserErrors": 0,
+      "image_sha256": "f066bcfe38576cf23a83b6aee97c89db899423eaa8cea7b4fae2703fe707cd80"
+    },
+    "after": {
+      "stage": "after",
+      "price": "$47.63",
+      "stock": "4 in stock",
+      "selectedId": 12,
+      "outboundRequests": 0,
+      "browserErrors": 0,
+      "image_sha256": "aeb076842137b998dced671fbc41fff0bcf47da966d0a614a419819507b86510"
+    },
+    "restored": {
+      "stage": "restored",
+      "price": "$42.00",
+      "stock": "7 in stock",
+      "selectedId": 12,
+      "outboundRequests": 0,
+      "browserErrors": 0,
+      "image_sha256": "f066bcfe38576cf23a83b6aee97c89db899423eaa8cea7b4fae2703fe707cd80"
+    }
+  },
+  "backup": {
+    "sha256": "72015933f293a698127e03ac46f00ffb2835f1945b4eefdda7f0fa701543ba8c",
+    "bytes": 169859
+  },
+  "whole_database": {
+    "tables": 48,
+    "tables_after_canary": 49,
+    "tables_restored": 48,
+    "backup_matches_restored": true,
+    "option_row_and_later_table_reverted": true
+  },
+  "checks": {
+    "duplicate_sku_rejected": true,
+    "staged_write_rolled_back": true,
+    "idempotent_batch": true,
+    "conflicting_replay_rejected": true,
+    "unrelated_product_unchanged": true,
+    "variation_ids_unchanged": true
+  },
+  "pixels": {
+    "changed_pixels_after_batch": 1033,
+    "different_pixels_after_restore": 0
+  }
+}
