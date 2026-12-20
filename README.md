@@ -1,5 +1,7 @@
 # WooCommerce variation recovery
 
+![A fictional WooCommerce lamp returns to its original price of 42 dollars and seven units after database restore.](evidence/cover.png)
+
 ## Buyer summary
 
 I tested a bulk price, tax and stock update on a disposable WooCommerce catalog and verified each SKU, variation ID and displayed price against independent expected results. A staged write rolled back, an identical replay made no second change, and a conflicting replay was rejected. Restoring the whole database returned the original storefront prices and stock, with a pixel comparison against the original screenshot.
